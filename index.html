@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#06152b">
+<meta name="description" content="NEXORA: inteligencia artificial, marketing digital, diseño web y automatización para empresas y emprendedores.">
+<title>NEXORA | Innovación sin límites</title>
+<style>
+:root{--navy:#06152b;--navy2:#0a2342;--blue:#087bd6;--gold:#e7b94f;--gold2:#ffe09a;--white:#f7f9ff;--muted:#b8c7dc}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 15%,#12365b 0,transparent 35%),linear-gradient(150deg,#041126,#071b34 55%,#041126);color:var(--white);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1160px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:#041226eF;border-bottom:1px solid #dcb75b55;backdrop-filter:blur(16px)}
+.nav{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:2px;font-size:clamp(22px,3vw,32px);color:var(--gold2)}.brand-mark{width:42px;height:42px;border:2px solid var(--gold);transform:rotate(45deg);display:grid;place-items:center;color:var(--gold);font-size:23px}.brand-mark span{transform:rotate(-45deg)}.brand small{display:block;font-size:9px;letter-spacing:3px;color:#d7c18b;font-weight:600}
+nav{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}nav a,.btn{border:1px solid #d9b75e88;border-radius:999px;padding:10px 15px;font-size:13px;font-weight:700;transition:.2s}nav a:hover,.btn:hover{transform:translateY(-2px);box-shadow:0 0 20px #e8bd5b55}.btn-gold{background:linear-gradient(120deg,#f8d77e,#d89d2c);color:#07172c;border:0}.btn-outline{background:#0a2442;color:var(--white)}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:34px;padding:68px 0 48px;min-height:590px}.eyebrow{color:var(--gold2);font-weight:800;letter-spacing:4px;text-transform:uppercase;font-size:12px}.hero h1{font-size:clamp(48px,7vw,82px);line-height:.98;margin:14px 0;color:var(--gold);letter-spacing:-3px}.hero h2{font-size:clamp(27px,4vw,43px);line-height:1.12;margin:0 0 18px}.hero p{color:var(--muted);font-size:18px;line-height:1.6;max-width:560px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.hero-photo{position:relative}.hero-photo:before{content:"";position:absolute;inset:8% -5% -4% 8%;border:1px solid var(--gold);border-radius:48% 48% 18px 18px;box-shadow:0 0 45px #087bd655}.hero-photo img{position:relative;width:100%;max-height:590px;object-fit:cover;object-position:center 28%;border-radius:48% 48% 18px 18px;display:block;box-shadow:0 24px 65px #0009}
+.strip{border-block:1px solid #e7b94f66;background:linear-gradient(90deg,#0b2d50,#07172d,#0b2d50);padding:18px 0}.strip-inner{display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap;text-align:center}.strip strong{color:var(--gold2);font-size:18px}.strip .number{font-size:clamp(22px,4vw,32px);font-weight:900;letter-spacing:1px}
+section{padding:72px 0}.section-head{text-align:center;margin-bottom:34px}.section-head .eyebrow{margin-bottom:10px}.section-head h2{font-size:clamp(30px,4vw,44px);margin:0}.section-head h2 span{color:var(--gold)}.section-head p{color:var(--muted);margin:12px auto 0;max-width:650px;line-height:1.6}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:linear-gradient(145deg,#102d4caa,#06162beF);border:1px solid #1689d477;border-radius:18px;padding:25px;min-height:190px;box-shadow:inset 0 1px #ffffff12;transition:.2s}.card:hover{transform:translateY(-5px);border-color:var(--gold);box-shadow:0 14px 35px #0005}.ico{font-size:34px;color:var(--gold);margin-bottom:15px}.card h3{margin:0 0 9px;font-size:20px}.card p{margin:0;color:var(--muted);line-height:1.55;font-size:14px}
+.lola{display:grid;grid-template-columns:.85fr 1.15fr;align-items:center;gap:45px;background:linear-gradient(110deg,#0b2a4a,#06152b);border:1px solid #dcb75b77;border-radius:26px;padding:25px;overflow:hidden}.lola img{width:100%;max-height:460px;object-fit:cover;object-position:center 20%;border-radius:18px}.lola h2{font-size:clamp(34px,5vw,52px);color:var(--gold);margin:0 0 12px}.lola p{color:var(--muted);line-height:1.7}.lola ul{padding-left:20px;line-height:2}.lola li::marker{color:var(--gold)}
+.benefits{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;text-align:center}.benefit{padding:20px 12px;border-right:1px solid #dcb75b66}.benefit:last-child{border:0}.benefit b{display:block;color:var(--gold2);margin-bottom:7px}.benefit span{font-size:13px;color:var(--muted)}
+.contact{text-align:center;background:radial-gradient(ellipse at center,#123b60,#06152b 70%);border-block:1px solid #dcb75b66}.contact h2{font-size:clamp(32px,5vw,48px);margin:0 0 12px}.contact p{color:var(--muted);margin:0 auto 25px;max-width:600px;line-height:1.6}.social{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:28px}.social a{border:1px solid #dcb75b88;padding:10px 15px;border-radius:999px;color:var(--gold2);font-size:13px}
+footer{padding:28px 0;color:#91a7c0;font-size:13px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:850px){.nav{padding:14px 0;align-items:flex-start;flex-direction:column}nav{justify-content:flex-start}.hero{grid-template-columns:1fr;padding-top:44px}.hero-photo{max-width:560px;margin:0 auto}.cards{grid-template-columns:repeat(2,1fr)}.lola{grid-template-columns:1fr}.lola img{max-height:440px;object-position:center 22%}.benefits{grid-template-columns:repeat(2,1fr)}.benefit:nth-child(2){border-right:0}}
+@media(max-width:540px){nav a{font-size:12px;padding:8px 11px}.hero h1{letter-spacing:-2px}.cards{grid-template-columns:1fr}.benefit{border-right:0;border-bottom:1px solid #dcb75b44}.strip-inner{flex-direction:column;gap:4px}.lola{padding:15px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#inicio"><span class="brand-mark"><span>N</span></span><span>NEXORA<small>INNOVACIÓN SIN LÍMITES</small></span></a>
+<nav aria-label="Navegación principal">
+<a href="#inicio">⌂ Inicio</a><a href="#servicios">Servicios</a><a href="#ia">Inteligencia Artificial</a><a href="#servicios">Marketing Digital</a><a href="#servicios">Diseño Web</a><a href="#servicios">Automatizaciones</a><a href="#lola">Conocé a Lola</a><a class="btn-gold" href="https://wa.me/5493517146474?text=Hola%20NEXORA%2C%20quiero%20hacer%20una%20consulta" target="_blank" rel="noopener">☏ Contactar</a>
+</nav></div></header>
+
+<main>
+<div class="wrap hero" id="inicio">
+<div><div class="eyebrow">Tecnología · creatividad · evolución</div><h1>NEXORA</h1><h2>El futuro de tu negocio <span style="color:var(--gold)">comienza aquí.</span></h2>
+<p>Impulsamos empresas y emprendimientos con inteligencia artificial, marketing digital, diseño web y soluciones que simplifican tu día a día.</p>
+<div class="hero-actions"><a class="btn btn-gold" href="https://wa.me/5493517146474?text=Hola%2C%20quiero%20conocer%20los%20servicios%20de%20NEXORA" target="_blank" rel="noopener">Hablemos por WhatsApp ↗</a><a class="btn btn-outline" href="#servicios">Explorar servicios</a></div>
+</div>
+<div class="hero-photo"><img src="assets/nexora-fundadora.jpeg" alt="Imagen de presentación de NEXORA"></div>
+</div>
+
+<div class="strip"><div class="wrap strip-inner"><strong>Hablemos de tu próximo proyecto</strong><span class="number">351 714 6474</span><a class="btn btn-gold" href="https://wa.me/5493517146474?text=Hola%20NEXORA%2C%20quiero%20informaci%C3%B3n" target="_blank" rel="noopener">Contactar ahora</a></div></div>
+
+<section id="servicios"><div class="wrap"><div class="section-head"><div class="eyebrow">Soluciones para crecer</div><h2>Nuestros <span>servicios</span></h2><p>Un ecosistema de herramientas digitales para que tu marca se destaque, conecte con sus clientes y trabaje de manera más inteligente.</p></div>
+<div class="cards">
+<article class="card" id="ia"><div class="ico">✧</div><h3>Inteligencia Artificial</h3><p>Incorporá herramientas de IA para potenciar ideas, tareas y procesos de tu negocio.</p></article>
+<article class="card"><div class="ico">↗</div><h3>Marketing Digital</h3><p>Mejorá tu presencia online y conectá con las personas que necesitan tus productos o servicios.</p></article>
+<article class="card"><div class="ico">▣</div><h3>Diseño Web</h3><p>Presentá tu marca con una página moderna, clara, adaptable a celulares y pensada para convertir visitas en consultas.</p></article>
+<article class="card"><div class="ico">⚙</div><h3>Automatizaciones</h3><p>Reducí tareas repetitivas y organizá mejor la atención, los contactos y los procesos.</p></article>
+<article class="card"><div class="ico">▶</div><h3>Contenido y videos</h3><p>Creá piezas visuales y videos para comunicar tu propuesta con una identidad consistente.</p></article>
+<article class="card"><div class="ico">◎</div><h3>Asistentes virtuales</h3><p>Diseñá experiencias de atención digital para responder consultas y acompañar a tus clientes.</p></article>
+</div></div></section>
+
+<section id="lola"><div class="wrap"><div class="lola">
+<img src="assets/lola-asistente.png" alt="Lola, asistente virtual de NEXORA, con auriculares y micrófono">
+<div><div class="eyebrow">Tu aliada digital</div><h2>¡Hola! Soy Lola.</h2><p>Soy la asistente virtual de NEXORA. Estoy acá para orientarte, ayudarte a conocer nuestros servicios y acercarte al equipo.</p><ul><li>Te ayudo a encontrar la solución adecuada.</li><li>Te cuento cómo podemos acompañar tu proyecto.</li><li>Te conecto con nuestro equipo por WhatsApp.</li></ul><a class="btn btn-gold" href="https://wa.me/5493517146474?text=Hola%20Lola%2C%20quiero%20hacer%20una%20consulta" target="_blank" rel="noopener">Hablar con Lola ↗</a><p style="font-size:12px;margin-top:14px">La atención se realiza por WhatsApp; Lola es la imagen de nuestra asistente virtual.</p></div>
+</div></div></section>
+
+<section><div class="wrap benefits"><div class="benefit"><b>✦ Innovación</b><span>Ideas y herramientas actuales</span></div><div class="benefit"><b>◇ Confianza</b><span>Comunicación clara y cercana</span></div><div class="benefit"><b>⌁ Acompañamiento</b><span>Soluciones según tu proyecto</span></div><div class="benefit"><b>☆ Crecimiento</b><span>Más posibilidades para tu marca</span></div></div></section>
+
+<section class="contact" id="contacto"><div class="wrap"><div class="eyebrow">Tu próximo paso empieza hoy</div><h2>Dale impulso a tu negocio con <span style="color:var(--gold)">NEXORA</span></h2><p>Contanos qué necesitás y conversemos sobre cómo la tecnología puede ayudarte a crecer.</p><a class="btn btn-gold" href="https://wa.me/5493517146474?text=Hola%20NEXORA%2C%20quiero%20empezar%20mi%20proyecto" target="_blank" rel="noopener">☏ Escribinos al 351 714 6474</a>
+<div class="social"><a href="#contacto">Instagram</a><a href="#contacto">Facebook</a><a href="#contacto">YouTube</a><a href="#contacto">TikTok</a></div></div></section>
+</main>
+<footer><div class="wrap foot"><span>© 2026 NEXORA · Innovación sin límites</span><span>Azul premium · Dorado metálico</span></div></footer>
+</body></html>
