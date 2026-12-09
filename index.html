@@ -23,13 +23,36 @@ section{padding:72px 0}.section-head{text-align:center;margin-bottom:34px}.secti
 footer{padding:28px 0;color:#91a7c0;font-size:13px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
 @media(max-width:850px){.nav{padding:14px 0;align-items:flex-start;flex-direction:column}nav{justify-content:flex-start}.hero{grid-template-columns:1fr;padding-top:44px}.hero-photo{max-width:560px;margin:0 auto}.cards{grid-template-columns:repeat(2,1fr)}.lola{grid-template-columns:1fr}.lola img{max-height:440px;object-position:center 22%}.benefits{grid-template-columns:repeat(2,1fr)}.benefit:nth-child(2){border-right:0}}
 @media(max-width:540px){nav a{font-size:12px;padding:8px 11px}.hero h1{letter-spacing:-2px}.cards{grid-template-columns:1fr}.benefit{border-right:0;border-bottom:1px solid #dcb75b44}.strip-inner{flex-direction:column;gap:4px}.lola{padding:15px}}
+
+/* Secciones nuevas NEXORA */
+.tag{display:inline-flex;border:1px solid #e7b94f66;color:var(--gold2);border-radius:999px;padding:7px 12px;font-size:11px;letter-spacing:1px;text-transform:uppercase}
+.solution-card{position:relative;overflow:hidden}.solution-card .mini{display:inline-block;margin-top:15px;color:var(--gold2);font-size:12px;font-weight:800}
+.demo-grid,.team-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.demo{border:1px solid #dcb75b66;border-radius:20px;background:linear-gradient(145deg,#102d4c,#06162b);overflow:hidden}
+.demo-visual{min-height:180px;padding:24px;display:grid;place-items:center;background:radial-gradient(ellipse at center,#17466e,#081a31)}
+.mock-window{width:min(100%,360px);border:1px solid #e7b94f88;border-radius:13px;background:#07172c;padding:15px;box-shadow:0 15px 35px #0005}
+.mock-top{display:flex;gap:5px;margin-bottom:14px}.mock-top i{width:7px;height:7px;border-radius:50%;background:var(--gold)}
+.mock-line{height:8px;border-radius:8px;background:#25496b;margin:9px 0}.mock-line.gold{background:linear-gradient(90deg,#f8d77e,#b98427);width:65%}
+.mock-pills{display:flex;gap:7px;flex-wrap:wrap}.mock-pills span{border:1px solid #e7b94f66;border-radius:8px;padding:7px;color:#ffe09a;font-size:10px}
+.demo-copy{padding:22px}.demo-copy h3{margin:0 0 8px}.demo-copy p{color:var(--muted);line-height:1.6;font-size:14px;margin:0}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.step{padding:24px;border-radius:18px;border:1px solid #1689d477;background:#0b2541}
+.step-num{font-size:34px;color:var(--gold);font-weight:900}.step h3{margin:8px 0}.step p{color:var(--muted);font-size:14px;line-height:1.6}
+.team-card{border:1px solid #dcb75b66;border-radius:20px;background:linear-gradient(145deg,#102d4c,#06162b);overflow:hidden}
+.team-card img{width:100%;height:280px;object-fit:cover;object-position:center 25%}.team-copy{padding:20px}.team-copy p{color:var(--muted);line-height:1.6;font-size:14px}
+.form-panel{max-width:760px;margin:30px auto 0;text-align:left;padding:26px;border:1px solid #dcb75b77;border-radius:22px;background:#071a31}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field label{display:block;color:var(--gold2);font-size:12px;font-weight:700;margin-bottom:7px}
+.field input,.field select,.field textarea{width:100%;padding:13px 14px;border:1px solid #42617f;border-radius:10px;background:#0c2744;color:#fff;font:inherit}
+.field textarea{min-height:110px;resize:vertical}.field.full{grid-column:1/-1}.form-actions{margin-top:16px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}.form-note{font-size:12px;color:var(--muted)}
+@media(max-width:850px){.steps{grid-template-columns:1fr}.demo-grid,.team-grid{grid-template-columns:1fr}}
+@media(max-width:540px){.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.form-panel{padding:17px}}
+
 </style>
 </head>
 <body>
 <header><div class="wrap nav">
 <a class="brand" href="#inicio"><span class="brand-mark"><span>N</span></span><span>NEXORA<small>INNOVACIÓN SIN LÍMITES</small></span></a>
 <nav aria-label="Navegación principal">
-<a href="#inicio">⌂ Inicio</a><a href="#servicios">Servicios</a><a href="#ia">Inteligencia Artificial</a><a href="#servicios">Marketing Digital</a><a href="#servicios">Diseño Web</a><a href="#servicios">Automatizaciones</a><a href="#lola">Conocé a Lola</a><a class="btn-gold" href="https://wa.me/5493517146474?text=Hola%20NEXORA%2C%20quiero%20hacer%20una%20consulta" target="_blank" rel="noopener">☏ Contactar</a>
+<a href="#inicio">⌂ Inicio</a><a href="#soluciones">Soluciones</a><a href="#demos">Mirá</a><a href="#proceso">Así trabajamos</a><a href="#equipo">Equipo</a><a href="#lola">Conocé a Lola</a><a class="btn-gold" href="https://wa.me/5493517146474?text=Hola%20NEXORA%2C%20quiero%20hacer%20una%20consulta" target="_blank" rel="noopener">☏ Contactar</a>
 </nav></div></header>
 
 <main>
@@ -53,6 +76,29 @@ footer{padding:28px 0;color:#91a7c0;font-size:13px}.foot{display:flex;justify-co
 <article class="card"><div class="ico">◎</div><h3>Asistentes virtuales</h3><p>Diseñá experiencias de atención digital para responder consultas y acompañar a tus clientes.</p></article>
 </div></div></section>
 
+
+<section id="soluciones"><div class="wrap"><div class="section-head"><div class="eyebrow">Tecnología aplicada a tu actividad</div><h2>Soluciones <span>para cada negocio</span></h2><p>Aplicaciones y herramientas digitales pensadas para ordenar la gestión, mejorar la atención y simplificar el trabajo cotidiano.</p></div><div class="cards">
+<article class="card solution-card"><div class="ico">🧘</div><h3>Pilates y estudios</h3><p>Organizá clases, cupos, reservas y seguimiento de alumnos desde un sistema simple y accesible.</p><span class="mini">TURNOS Y CLASES</span></article>
+<article class="card solution-card"><div class="ico">🏋️</div><h3>Gimnasios</h3><p>Administrá socios, membresías, horarios, asistencia y vencimientos en un solo lugar.</p><span class="mini">SOCIOS Y MEMBRESÍAS</span></article>
+<article class="card solution-card"><div class="ico">🥗</div><h3>Nutricionistas</h3><p>Gestioná agenda, consultas y seguimiento de pacientes con una experiencia ordenada.</p><span class="mini">AGENDA PROFESIONAL</span></article>
+<article class="card solution-card"><div class="ico">📦</div><h3>Mayoristas</h3><p>Facilitá pedidos, catálogo, clientes y administración comercial con herramientas digitales.</p><span class="mini">PEDIDOS Y CLIENTES</span></article>
+<article class="card solution-card"><div class="ico">📊</div><h3>Gestión contable</h3><p>Centralizá información administrativa, movimientos y reportes para tener una visión clara del negocio.</p><span class="mini">CONTROL Y REPORTES</span></article>
+<article class="card solution-card"><div class="ico">▦</div><h3>QR para negocios</h3><p>Acercá tus productos, servicios, cartas o información a tus clientes con códigos QR personalizados.</p><span class="mini">ACCESO RÁPIDO</span></article>
+</div></div></section>
+<section id="demos"><div class="wrap"><div class="section-head"><div class="eyebrow">Conocé cómo funcionan</div><h2>Mirá nuestras <span>demostraciones</span></h2><p>Una primera mirada a las experiencias digitales que podemos adaptar a las necesidades de tu actividad.</p></div><div class="demo-grid">
+<article class="demo"><div class="demo-visual"><div class="mock-window"><div class="mock-top"><i></i><i></i><i></i></div><div class="mock-line gold"></div><div class="mock-line" style="width:90%"></div><div class="mock-line" style="width:72%"></div><div class="mock-pills"><span>Reservar turno</span><span>Mis clases</span><span>Horarios</span></div></div></div><div class="demo-copy"><h3>Turnos online</h3><p>Una experiencia para que tus clientes consulten disponibilidad, reserven horarios y organicen sus actividades de forma práctica.</p></div></article>
+<article class="demo"><div class="demo-visual"><div class="mock-window"><div class="mock-top"><i></i><i></i><i></i></div><div class="mock-line gold"></div><div class="mock-pills"><span>Ingresos</span><span>Egresos</span><span>Reportes</span></div><div style="display:flex;align-items:end;gap:8px;height:65px;margin-top:15px"><span style="height:35%;flex:1;background:#2879a9;border-radius:5px 5px 0 0"></span><span style="height:65%;flex:1;background:#d6a943;border-radius:5px 5px 0 0"></span><span style="height:48%;flex:1;background:#2879a9;border-radius:5px 5px 0 0"></span><span style="height:90%;flex:1;background:#d6a943;border-radius:5px 5px 0 0"></span></div></div></div><div class="demo-copy"><h3>Gestión contable</h3><p>Un panel para visualizar movimientos, ordenar la información administrativa y consultar indicadores del negocio.</p></div></article>
+</div><p style="text-align:center;color:var(--muted);font-size:13px;margin-top:18px">Las imágenes son representaciones ilustrativas. Cada sistema se define y desarrolla según el proyecto.</p></div></section>
+<section id="proceso"><div class="wrap"><div class="section-head"><div class="eyebrow">Un camino simple y acompañado</div><h2>Así <span>trabajamos</span></h2><p>Convertimos tu necesidad en una solución digital, con comunicación clara en cada etapa.</p></div><div class="steps">
+<article class="step"><div class="step-num">01</div><h3>Te escuchamos</h3><p>Conversamos sobre tu negocio, tus objetivos y los desafíos que querés resolver.</p></article>
+<article class="step"><div class="step-num">02</div><h3>Diseñamos juntos</h3><p>Definimos una propuesta y una experiencia adaptada a tu forma de trabajar.</p></article>
+<article class="step"><div class="step-num">03</div><h3>Ponemos en marcha</h3><p>Implementamos la solución y te acompañamos para que puedas aprovecharla.</p></article>
+</div></div></section>
+<section id="equipo"><div class="wrap"><div class="section-head"><div class="eyebrow">Personas detrás de la tecnología</div><h2>Detrás de <span>NEXORA</span></h2><p>Combinamos creatividad, tecnología y cercanía para transformar ideas en herramientas útiles.</p></div><div class="team-grid">
+<article class="team-card"><img src="assets/nexora-fundadora.jpeg" alt="Presentación de NEXORA"><div class="team-copy"><h3>Una mirada cercana</h3><p>Escuchamos cada proyecto y buscamos entender qué necesita cada negocio antes de proponer una solución.</p></div></article>
+<article class="team-card"><img src="assets/lola-asistente.png" alt="Lola, asistente virtual de NEXORA"><div class="team-copy"><h3>Atención personalizada</h3><p>Te acompañamos desde la primera consulta hasta la puesta en marcha de tu herramienta digital.</p></div></article>
+</div></div></section>
+
 <section id="lola"><div class="wrap"><div class="lola">
 <img src="assets/lola-asistente.png" alt="Lola, asistente virtual de NEXORA, con auriculares y micrófono">
 <div><div class="eyebrow">Tu aliada digital</div><h2>¡Hola! Soy Lola.</h2><p>Soy la asistente virtual de NEXORA. Estoy acá para orientarte, ayudarte a conocer nuestros servicios y acercarte al equipo.</p><ul><li>Te ayudo a encontrar la solución adecuada.</li><li>Te cuento cómo podemos acompañar tu proyecto.</li><li>Te conecto con nuestro equipo por WhatsApp.</li></ul><a class="btn btn-gold" href="https://wa.me/5493517146474?text=Hola%20Lola%2C%20quiero%20hacer%20una%20consulta" target="_blank" rel="noopener">Hablar con Lola ↗</a><p style="font-size:12px;margin-top:14px">La atención se realiza por WhatsApp; Lola es la imagen de nuestra asistente virtual.</p></div>
@@ -60,8 +106,23 @@ footer{padding:28px 0;color:#91a7c0;font-size:13px}.foot{display:flex;justify-co
 
 <section><div class="wrap benefits"><div class="benefit"><b>✦ Innovación</b><span>Ideas y herramientas actuales</span></div><div class="benefit"><b>◇ Confianza</b><span>Comunicación clara y cercana</span></div><div class="benefit"><b>⌁ Acompañamiento</b><span>Soluciones según tu proyecto</span></div><div class="benefit"><b>☆ Crecimiento</b><span>Más posibilidades para tu marca</span></div></div></section>
 
-<section class="contact" id="contacto"><div class="wrap"><div class="eyebrow">Tu próximo paso empieza hoy</div><h2>Dale impulso a tu negocio con <span style="color:var(--gold)">NEXORA</span></h2><p>Contanos qué necesitás y conversemos sobre cómo la tecnología puede ayudarte a crecer.</p><a class="btn btn-gold" href="https://wa.me/5493517146474?text=Hola%20NEXORA%2C%20quiero%20empezar%20mi%20proyecto" target="_blank" rel="noopener">☏ Escribinos al 351 714 6474</a>
+<section class="contact" id="contacto"><div class="wrap"><div class="eyebrow">Tu próximo paso empieza hoy</div><h2>Solicitá tu <span style="color:var(--gold)">propuesta</span></h2><p>Contanos qué necesitás y conversemos sobre cómo la tecnología puede ayudarte a crecer.</p>
+<form class="form-panel" id="contactForm"><div class="form-grid">
+<div class="field"><label for="nombre">Nombre y apellido</label><input id="nombre" name="nombre" required placeholder="Cómo te llamás"></div>
+<div class="field"><label for="negocio">Nombre del negocio</label><input id="negocio" name="negocio" placeholder="Tu empresa o emprendimiento"></div>
+<div class="field"><label for="email">Correo electrónico</label><input id="email" name="email" type="email" placeholder="nombre@correo.com"></div>
+<div class="field"><label for="telefono">Teléfono</label><input id="telefono" name="telefono" type="tel" placeholder="Tu número de contacto"></div>
+<div class="field full"><label for="solucion">¿Qué solución te interesa?</label><select id="solucion" name="solucion"><option value="">Seleccioná una opción</option><option>Pilates y estudios</option><option>Gimnasios</option><option>Nutricionistas</option><option>Mayoristas</option><option>Gestión contable</option><option>QR para negocios</option><option>Diseño web / marketing / IA</option><option>Otra consulta</option></select></div>
+<div class="field full"><label for="mensaje">Contanos qué necesitás</label><textarea id="mensaje" name="mensaje" placeholder="Describí brevemente tu proyecto o consulta"></textarea></div>
+</div><div class="form-actions"><button class="btn btn-gold" type="submit">Enviar consulta por WhatsApp ↗</button><span class="form-note">Se abrirá WhatsApp para que confirmes el envío.</span></div></form>
 <div class="social"><a href="#contacto">Instagram</a><a href="#contacto">Facebook</a><a href="#contacto">YouTube</a><a href="#contacto">TikTok</a></div></div></section>
 </main>
 <footer><div class="wrap foot"><span>© 2026 NEXORA · Innovación sin límites</span><span>Azul premium · Dorado metálico</span></div></footer>
+<script>
+document.getElementById('contactForm')?.addEventListener('submit',function(e){
+ e.preventDefault();const f=new FormData(this);
+ const lines=['Hola NEXORA, quiero solicitar información.','Nombre: '+(f.get('nombre')||''),'Negocio: '+(f.get('negocio')||''),'Email: '+(f.get('email')||''),'Teléfono: '+(f.get('telefono')||''),'Solución: '+(f.get('solucion')||'Sin especificar'),'Consulta: '+(f.get('mensaje')||'')];
+ window.open('https://wa.me/5493517146474?text='+encodeURIComponent(lines.join('\n')),'_blank','noopener');
+});
+</script>
 </body></html>
